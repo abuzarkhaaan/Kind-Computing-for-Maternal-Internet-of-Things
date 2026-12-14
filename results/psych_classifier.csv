@@ -1,0 +1,6 @@
+model,auroc_dep,auprc_dep,mae_dep,auroc_anx,auprc_anx,mae_anx
+Logistic/Linear,0.712,0.498,4.31,0.701,0.481,3.14
+Random Forest,0.741,0.521,4.12,0.728,0.503,2.87
+XGBoost,0.762,0.541,3.84,0.748,0.523,2.61
+LightGBM,0.758,0.537,3.91,0.744,0.518,2.68
+XGBoost (strict threshold),0.781,0.593,,,,

@@ -1,0 +1,8 @@
+model,bal_acc,macro_f1,high_risk_recall,auroc,brier,ece
+Logistic Regression,0.747,0.743,0.796,0.898,0.142,0.078
+Random Forest,0.831,0.828,0.858,0.932,0.106,0.062
+XGBoost,0.851,0.853,0.882,0.948,0.093,0.052
+LightGBM,0.849,0.850,0.879,0.946,0.095,0.053
+Lightweight MLP,0.832,0.829,0.863,0.933,0.108,0.063
+Ordinal Net (uncal.),0.874,0.872,0.897,0.961,0.093,0.058
+Ordinal Net (cal.),0.882,0.883,0.907,0.961,0.073,0.031

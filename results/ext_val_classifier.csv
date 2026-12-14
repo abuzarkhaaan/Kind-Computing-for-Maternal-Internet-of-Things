@@ -1,0 +1,5 @@
+model,bal_acc_soft,auroc_soft,recall_soft,bal_acc_strict,auroc_strict,recall_strict
+Random Forest,0.712,0.783,0.753,0.681,0.762,0.721
+XGBoost,0.731,0.801,0.773,0.698,0.778,0.741
+LightGBM,0.729,0.798,0.771,0.696,0.775,0.738
+Ordinal Net,0.763,0.831,0.804,0.749,0.831,0.776

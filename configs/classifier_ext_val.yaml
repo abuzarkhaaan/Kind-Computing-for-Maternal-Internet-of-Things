@@ -1,0 +1,20 @@
+seed: 42
+dataset: ext_val
+task: risk_classification_binary
+split: [0.75, 0.25]
+n_seeds: 5
+
+model:
+  n_blk: 3
+  d_h: 64
+  dropout: 0.2
+  ordinal_classes: 3
+
+label_map_soft:
+  zeta: 0.0
+
+label_map_strict:
+  zeta: 1.0
+
+calibration:
+  method: temperature_scaling

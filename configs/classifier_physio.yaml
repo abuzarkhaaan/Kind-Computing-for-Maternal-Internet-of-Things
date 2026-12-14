@@ -1,0 +1,32 @@
+seed: 42
+dataset: physio
+task: risk_classification
+split: [0.70, 0.15, 0.15]
+n_folds: 5
+n_seeds: 5
+
+model:
+  n_blk: 3
+  d_h: 64
+  dropout: 0.2
+  ordinal_classes: 3
+
+training:
+  epochs: 100
+  batch_size: 64
+  lr: 1.0e-3
+  weight_decay: 1.0e-4
+  lambda_primary: 1.0
+  lambda_secondary: 0.3
+  alpha_reg: 1.0e-4
+  gamma_focal: 2.0
+  cost_matrix:
+    hi_lo: 3.0
+    hi_md: 2.0
+    md_lo: 1.0
+
+calibration:
+  method: temperature_scaling
+
+smote: true
+robust_scaler: true

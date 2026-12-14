@@ -1,0 +1,22 @@
+name: kind-edge
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy>=1.24
+  - pandas>=2.0
+  - scikit-learn>=1.3
+  - scipy>=1.11
+  - matplotlib>=3.8
+  - seaborn>=0.13
+  - tqdm>=4.66
+  - pyyaml>=6.0
+  - joblib>=1.3
+  - pip
+  - pip:
+    - torch>=2.1
+    - pulp>=2.7
+    - xgboost>=2.0
+    - lightgbm>=4.1
+    - shap>=0.44

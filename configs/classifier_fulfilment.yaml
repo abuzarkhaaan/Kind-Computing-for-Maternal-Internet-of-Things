@@ -1,0 +1,25 @@
+seed: 42
+dataset: fulfilment
+task: request_fulfilment
+split: temporal
+n_seeds: 5
+
+features:
+  tfidf:
+    max_features: 5000
+    ngram_range: [1, 2]
+  metadata:
+    - account_age
+    - activity_score
+    - reputation
+    - time_of_day
+    - day_of_week
+
+calibration:
+  method: isotonic
+
+leakage_free: true
+excluded_fields:
+  - post_request_response
+  - requester_id
+  - username

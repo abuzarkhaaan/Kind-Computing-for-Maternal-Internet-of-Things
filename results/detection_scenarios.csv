@@ -1,0 +1,4 @@
+method,detection_rate,false_rate,state_macro_f1,escalation_misroutes
+Opportunity Detector,0.854,0.068,0.782,0
+Risk-threshold baseline,0.521,0.286,0.413,7
+Rule-based baseline,0.688,0.195,0.564,0

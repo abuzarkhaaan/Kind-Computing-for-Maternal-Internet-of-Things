@@ -1,0 +1,15 @@
+data/
+*.pt
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.env
+*.log
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+*.csv.gz
+*.pkl
